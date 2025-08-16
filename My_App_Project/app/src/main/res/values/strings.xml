@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">My_App_Project</string>
+    <string name="nema_podataka">trenutno nema podataka za testiranje. Napravite prvi unos</string>
+    <string name="statistika">statistika</string>
+    <string name="statistika_potrosnje">Statistika potrosnje</string>
+    <string name="moja_brisanja">moja brisanja</string>
+    <string name="izbrisi">Izbrisi jelo</string>
+    <string name="popis_jela">popis_jela</string>
+    <string name="popis_jela1">Popis jela</string>
+    <string name="dodaj_jelo">dodaj_jelo</string>
+    <string name="slika">sl</string>
+    <string name="naziv_jela">IME JELA</string>
+    <string name="nutritinvna">Nutritivna vrijednost</string>
+    <string name="spremi">Spremi</string>
+    <string name="unesi_broj">Unesi broj</string>
+    <string name="dodaj_novo_jelo">DODAJ NOVO JELO</string>
+    <string name="potvrdi_brisanje">POTVRDI BRISANJE</string>
+    <string name="potvrdi">POTVRDI</string>
+    <string name="odustani">ODUSTANI</string>
+    <string name="nutrtivna">kalorija: </string>
+    <string name="dish">dish</string>
+    <string name="dodaj_unesene_kalorije">Dodaj unesene kalorije</string>
+    <string name="ime_jela">Ime jela:</string>
+    <string name="nazad">Nazad</string>
+    <string name="broj_kalorija">Broj Kalorija:</string>
+    <string name="odaberi_datum">Odaberi datum</string>
+    <string name="odaberite_datum_posjeta">Datum kada su unesnene kalorije</string>
+    <string name="datum">DATUM:</string>
+    <string name="dodaj">Dodaj</string>
+</resources>
